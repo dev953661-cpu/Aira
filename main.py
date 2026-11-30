@@ -71,4 +71,5 @@ async def roast(interaction: discord.Interaction, user: discord.Member):
         f"{user.mention} even Google can't find your talent! 🔍",
         f"{user.mention} you play like you are using a TV remote! 🎮",
         f"{user.mention} your jokes are drier than my notes! 📚",
-        f"{user.mention} if laz
+        f"{user.mention} if laz... then samajh jao, khatam!")
+    
