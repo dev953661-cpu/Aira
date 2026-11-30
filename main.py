@@ -61,15 +61,9 @@ async def goodnight(interaction: discord.Interaction):
 # --- ROAST 15+ ---
 @bot.tree.command(name="roast", description="Roast Someone")
 async def roast(interaction: discord.Interaction, user: discord.Member):
-    roasts = [
-        f"{user.mention} your brain is like WiFi, weak signal! 🤣",
-        f"{user.mention} you are so slow, even turtle left you behind! 🐢",
-        f"{user.mention} Aira is smarter than you, accept it! 😎",
-        f"{user.mention} your gameplay is like my homework, always incomplete! 💀",
-        f"{user.mention} bro thinks he is pro, but who said? 🙅‍♀️",
-        f"{user.mention} your IQ is like my battery at 1% - about to die! 🔋",
-        f"{user.mention} even Google can't find your talent! 🔍",
-        f"{user.mention} you play like you are using a TV remote! 🎮",
-        f"{user.mention} your jokes are drier than my notes! 📚",
-        f"{user.mention} if laz... then samajh jao, khatam!",
-    
+    roasts = [    "Bhai leave it, you can't do it!",
+    "Bhai your brain is on airplane mode!",
+    "Bhai you are so slow, even a turtle will win!",
+    "Bhai you better stay quiet, that's best!",
+    "Bhai if laz... then understand, it's over!",
+             ]
