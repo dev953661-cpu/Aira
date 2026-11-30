@@ -39,7 +39,7 @@ async def iampro(interaction: discord.Interaction):
     await interaction.response.send_message("who said? 🙅‍♀️")
 
 @bot.tree.command(name="iamhungry", description="I am hungry")
-async def iam hungry(interaction: discord.Interaction):
+async def iam_hungry(interaction: discord.Interaction):
     await interaction.response.send_message("same same 🥺🍕")
 
 @bot.tree.command(name="tri9ple", description="TRI9PLE always")
